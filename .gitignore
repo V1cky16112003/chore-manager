@@ -7,3 +7,7 @@ venv/
 .venv/
 *.db
 *.zip
+
+# Interview prep docs (kept in a private repo)
+interview-prep*
+project explanation document.*
